@@ -51,6 +51,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [Dryad](https://datadryad.org/) – Curated, general-purpose repository for research data.
 - [PLOS Data Repository](https://plos.org/data-accessibility/) – Promotes open data in science publishing.
 - [AI Science Tracker](https://aisciencetracker.org/) – CC BY 4.0 catalog of AI-enabled scientific results with source papers, dates and evidence levels.
+- [Cazimi Retrograde Ephemeris](https://github.com/cazimi-live/retrograde-ephemeris) – CC BY 4.0 JSON dataset of planetary retrograde stations, shadow boundaries and Sun conjunctions to the minute (UTC), computed from NASA JPL DE421.
 
 ## Geospatial & Mapping Data
 
